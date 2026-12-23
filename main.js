@@ -143,11 +143,11 @@ UI_ChannelCache = 1;		// caching script emotes, additional media database and de
 
 	/* -- single variables -- */
 
-Favicon_URL = 'https://dl.dropboxusercontent.com/s/xgefazzyhs8xncp/icon.png';
+Favicon_URL = '';
 
-MiniLogo_URL = 'https://dl.dropboxusercontent.com/s/xgefazzyhs8xncp/icon.png';
+MiniLogo_URL = 'https://i.ibb.co/0jcsxzfQ/Wk-QZ1rx.png';
 
-ChannelName_Caption = 'CyTube Plus';
+ChannelName_Caption = '★★★ FMOYT ★★★ MOVIES | GAMES | TRIVIA  ★★★';
 
 HeaderDropMenu_Title = 'Synch';
 
@@ -161,7 +161,7 @@ AttentionBar_URL = '';
 
 ChannelAnnouncement_Title = 'Administration Message';
 
-TitleIcon_URL = 'https://dl.dropboxusercontent.com/s/xgefazzyhs8xncp/icon.png';
+TitleIcon_URL = 'https://i.ibb.co/0jcsxzfQ/Wk-QZ1rx.png';
 
 TitleBarDescription_Caption = 'Now Playing:';
 
@@ -181,27 +181,12 @@ PlayerHiding_URL = 'https://dl.dropboxusercontent.com/s/xz2o99scw5i7aai/stop.png
 
 GroupEmotes_Number = 100;
 
-ExternalScript_URL = '';
-
-	/* -- arrays -- */
-
-HeaderDropMenu_Array = [
-['CyTube Servers', ''],
-['Calzoneman CyTube', 'http://cytu.be/'],
-['6irc Synchtube', 'http://synchtube.6irc.net/'],
-['CyTube Stuff', ''],
-['Source code', 'https://github.com/calzoneman/sync'],
-['FAQ', 'https://github.com/calzoneman/sync/wiki/Beginner%27s-Guide-and-FAQ'],
-['IRC', 'http://webchat.6irc.net/?channels=chat,synchtube'],
-['CyTube Plus', 'https://github.com/zimny-lech/CyTube-Plus'],
-];
-
 MOTDAutoLogo_Array = [
-'https://dl.dropboxusercontent.com/s/7mrz85gl29eiiks/logo.png',
+'https://u.cubeupload.com/herbalremedies/fmoytsolo.png',
 ];
 
 MOTDTabs_Array = [
-['Home',	'Welcome to our channel!'],
+['Home',	'Welcome to FMOYT'],
 ['Playlist',	'Playlist tab.<br /><br />We watched this, that and this.'],
 ['Schedule',	'Schedule:<br /><br /><ul><li>Monday: ...</li><li>Tuesday: ...</li><li>Wendesday: ...</li><li>Thursday: ...</li><li>Friday: ...</li><li>Saturday: ...</li><li>Sunday: ...</li></ul>'],
 ['Contact',	'Contact:<br /><br />Email - ...<br />Skype - ...'],
@@ -253,9 +238,9 @@ UnicodeChars_Array = [
 '☑', '☒', '✡', '☪', '✝', '☭', '☯', 'Ⓐ', '☕', '♨', '¥', '©', '∞',
 ];
 
-ChannelGalleries_Array = [
-['Anime pictures', 'http://imgur.com/a/SjwJb/embed'],
-['Historical photos', 'http://imgur.com/a/vnwC2/embed'],
+/ChannelGalleries_Array = [
+/['Anime pictures', 'http://imgur.com/a/SjwJb/embed'],
+;['Historical photos', 'http://imgur.com/a/vnwC2/embed'],
 ];
 
 	/* -- HTML/CSS -- */
@@ -294,13 +279,13 @@ ThemesCSS = [
 ];
 
 TopUserLogo = [
-['cytube plus', 'https://dl.dropboxusercontent.com/s/7mrz85gl29eiiks/logo.png', 90],
+//['cytube plus', 'https://dl.dropboxusercontent.com/s/7mrz85gl29eiiks/logo.png', 90],
 ['anime girl', 'https://dl.dropboxusercontent.com/s/knxd7dpup1u8lm3/azuki.png', 200],
 ['cosmos', 'https://dl.dropboxusercontent.com/s/v6dx49yqk5e3i2d/cosmos.jpg', 200],
 ['disco ball', 'https://dl.dropboxusercontent.com/s/ahpfm25pglc8j01/disco.jpg', 162],
 ['japanese landscape', 'https://dl.dropboxusercontent.com/s/llylt832evxrp6e/japan.jpg', 200],
 ['korean collage', 'https://dl.dropboxusercontent.com/s/qud9adhs183dq30/korea.jpg', 160],
-['my little pony', 'https://dl.dropboxusercontent.com/s/r4ozo8oj8lmerec/mlp.jpg', 190],
+//['my little pony', 'https://dl.dropboxusercontent.com/s/r4ozo8oj8lmerec/mlp.jpg', 190],
 ];
 
 EmptyCornerBackground = [
